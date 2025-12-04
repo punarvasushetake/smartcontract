@@ -1,0 +1,1 @@
+A decentralized college student record management smart contract built using Solidity, compiled and deployed on Remix IDE via MetaMask on the Sepolia test network, enabling secure student data storage, attendance updates, and admin-controlled access.
